@@ -1,15 +1,12 @@
-# Simple-Linear-Regression
+# Simple Linear Regression
 
-This is a simple Linear Regression Model in python using the python's machine learning library. The model plots a straight line after being trained on a training set and its performance is evaluated for a testing set.
+A short scikit-learn example that fits a line to one feature, reports R² on held-out data, and plots the training and test sets.
 
-Requirements:
-    1) Python 2.7+
-    Required python libraries:
-    1) numpy
-    2) matplotlib
-    3) pandas
-    4) sklearn
+```bash
+pip install -r requirements.txt
+python simple_linear_regression.py data.csv
+```
 
-The python implementation uses the sklearn library to build a regression model which is trained with the training set. The graph for the regression line is plotted against the original data values.
+The CSV needs a header row, with the feature in the first column and the label in the last.
 
-Before using the dataset, the data preprocessing is done. 
+This was one of my first machine learning exercises, from 2017. See also [Multiple Linear Regression](https://github.com/ashwani1310/Multiple-Linear-Regression).
